@@ -1,0 +1,6 @@
+Color maps a really interesting in their use of measuring data. one of the most common applications of color mapping is for the temperature or the weather. 
+A spectrum is provided with a key for the graph and then data is visualized using said data. 
+When it comes to weather displayed using color map typically no color would represent no rainfall and then where there is rain there is a spectrum of colors. 
+In an circular area where it is raining the outer edges would have a brighter color representing a lower density of rain. 
+closer to the center of the rain cloud the color on the color map would be darker representing a larger amount of rain. 
+Color maps are common used to display a density of occurrences using a shade of color on a spectrum given for that specific graph. Color maps are used across multiple fields to display data.
